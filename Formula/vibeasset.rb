@@ -30,7 +30,7 @@ class Vibeasset < Formula
     <<~EOS
       Next steps:
         1. Create an API key at https://vibeasset.dev/console
-        2. Sign in: vibeasset auth login --api-url https://vibeasset.dev
+        2. Sign in: vibeasset auth login
         3. Setup guide & MCP config: https://vibeasset.dev/guide
     EOS
   end

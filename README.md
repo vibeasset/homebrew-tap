@@ -12,7 +12,7 @@ brew install vibeasset/tap/vibeasset
 
 ```sh
 vibeasset --version
-vibeasset auth login --api-url https://vibeasset.dev
+vibeasset auth login
 ```
 
 Documentation & MCP setup: <https://vibeasset.dev/guide>
